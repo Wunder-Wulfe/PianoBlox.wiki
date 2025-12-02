@@ -1,5 +1,4 @@
-# Home
-[Home](Home)
+# [Welcome Page](Welcome-Page)
 ----
 # Tutorial
 [Getting Started](Getting-Started)
