@@ -1,4 +1,4 @@
-# [Welcome Page](Welcome-Page)
+# [Welcome Page](Home)
 
 ----
 
